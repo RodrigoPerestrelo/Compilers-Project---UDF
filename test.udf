@@ -1,0 +1,4 @@
+public int udf() {
+  writeln "string";
+  return 0;
+}
